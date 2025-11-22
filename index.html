@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>E-Cell - Innovate, Create and Grow</title>
+
+    <!-- original fonts / libs -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Rye&family=Tilt+Prism&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Rye&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Great+Vibes&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.min.css"
+        class="css" />
+    <link rel="stylesheet" href="style.css" class="css" />
+</head>
+
+<body>
+    <div data-scroll-container class="main">
+        <div id="loader">
+            <div id="topheading">
+                <h5 class="reveal">E-Cell IGDTUW</h5>
+                <h5 class="reveal">&copy; 2025 </h5>
+            </div>
+            <h1 class="reveal">
+                <div class="smallText">
+                    <span class="smallFont">Innovate </span>
+                    <span class="smallFont">Create</span>
+                    <span class="smallFont">Grow </span>
+                </div>
+                <span class="hide"><span id="font-change"> E-Cell Igdtuw
+                    </span></span>
+            </h1>
+        </div>
+
+        <div id="green"></div>
+
+        <div class="homepage">
+            <!-- Header -->
+            <header role="banner">
+                <nav class="nav" aria-label="Primary">
+                    <a class="brand" href="#home">
+                        <img src="logo.jpeg" alt="E-Cell IGDTUW logo" />
+                        <div>
+                            <div class="title">E-Cell IGDTUW</div>
+                            <div class="subtitle">Innovate • Create • Grow</div>
+                        </div>
+                    </a>
+
+                    <div class="links" id="navLinks">
+                        <a href="#about">About</a>
+                        <a href="#events">Events</a>
+                        <a href="#team">Team</a>
+                        <a href="#blogs">Blogs</a>
+                        <a href="#gallery">Gallery</a>
+                        <a href="#updates">Updates</a>
+                        <a class="cta" href="contact.html">Contact Us</a>
+                    </div>
+
+                    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-controls="drawer"
+                        aria-expanded="false">
+                        <span></span><span></span><span></span>
+                    </button>
+                </nav>
+            </header>
+
+            <!-- Mobile Drawer -->
+            <div class="drawer" id="drawer" aria-hidden="true">
+                <div class="drawer-panel" role="dialog" aria-label="Mobile menu">
+                    <button class="close" id="closeDrawer" aria-label="Close menu">Close</button>
+                    <a href="#about" class="dlink">About</a>
+                    <a href="#events" class="dlink">Events</a>
+                    <a href="#team" class="dlink">Team</a>
+                    <a href="#blogs" class="dlink">Blogs</a>
+                    <a href="#gallery" class="dlink">Gallery</a>
+                    <a href="#updates" class="dlink">Updates</a>
+                    <a href="contact.html" class="dlink">Contact Us</a>
+                </div>
+            </div>
+
+            <!-- Hero -->
+            <main id="home">
+                <section class="hero">
+                    <div class="badge">Welcome to the Entrepreneurship Cell • IGDTUW</div>
+                    <h1 class="headline">Where ideas <span class="accent">spark</span> and founders <span
+                            class="accent">grow</span>.</h1>
+                    <p class="sub">We’re a student-run community empowering innovators through hands-on events,
+                        mentorship, and real-world projects. Join us to build, ship, and showcase your ideas.</p>
+                    <div class="hero-buttons">
+                        <a class="btn primary" href="#events">Explore Events</a>
+                        <a class="btn" href="#about">Learn More</a>
+                    </div>
+
+                    <div class="hero-art" aria-hidden="true">
+                        <div class="grid"></div>
+                        <img class="floating"
+                            src="https://images.unsplash.com/photo-1529336953121-a0f91c7b1a25?q=80&w=1600&auto=format&fit=crop"
+                            alt="" />
+                    </div>
+                </section>
+
+                <!-- About -->
+                <section id="about">
+                    <h2 class="section-title">About E-Cell</h2>
+                    <p class="muted">E-Cell IGDTUW fosters an entrepreneurial mindset through speaker sessions,
+                        hackathons, bootcamps, and startup collaborations. We’re open to all disciplines—if you’re
+                        curious and love building, you belong here.</p>
+
+                    <div class="cards" style="margin-top:18px">
+                        <article class="card">
+                            <div class="chip">🚀 Focus</div>
+                            <h3>Build fast. Learn faster.</h3>
+                            <p>Project-first initiatives that help you prototype, validate, and iterate.</p>
+                        </article>
+                        <article class="card">
+                            <div class="chip">🤝 Community</div>
+                            <h3>Peers & Mentors</h3>
+                            <p>Meet founders, engineers, designers, and mentors who’ve been there.</p>
+                        </article>
+                        <article class="card">
+                            <div class="chip">🎯 Outcomes</div>
+                            <h3>From idea to demo day</h3>
+                            <p>Showcase your work in college-wide demos, fests, and partner events.</p>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Events -->
+                <section id="events">
+                    <h2 class="section-title">Upcoming Events</h2>
+                    <div class="cards events-grid">
+                        <article class="card event"
+                            data-detail="Join alumni founders for a candid fireside on building 0→1. Real stories, practical tips, and live Q&amp;A."
+                            data-link="events/fireside.html">
+                            <div class="chip">Sep 20</div>
+                            <h3>Founder Fireside</h3>
+                            <p>Interactive Q&A with alumni founders on building 0→1 at college.</p>
+                            <a class="btn small" href="events/fireside.html">Register</a>
+                        </article>
+
+                        <article class="card event"
+                            data-detail="A 2-day hands-on sprint to prototype and test ideas quickly with mentors and peers."
+                            data-link="events/design-sprint.html">
+                            <div class="chip">Oct 05</div>
+                            <h3>Design Sprint</h3>
+                            <p>Hands-on workshop to go from a problem statement to a tested prototype.</p>
+                            <a class="btn small" href="events/design-sprint.html">Apply</a>
+                        </article>
+
+                        <article class="card event"
+                            data-detail="College hackathon for social-impact tech — build, ship and demo your MVPs for mentorship and prizes."
+                            data-link="events/hackathon.html">
+                            <div class="chip">Nov 16</div>
+                            <h3>Hackathon: Build for Bharat</h3>
+                            <p>Solve real problems. Ship your MVP. Win mentorship and goodies.</p>
+                            <a class="btn small" href="events/hackathon.html">Know More</a>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Sponsors / Partnerships - auto-scrolling (dummy logos) -->
+                <section id="sponsors" aria-label="Sponsors">
+                    <h2 class="section-title">Partners & Sponsors</h2>
+                    <div class="sponsors-wrap">
+                        <div class="sponsors-track" id="sponsorsTrack">
+                            <div class="sponsor"><img src="https://via.placeholder.com/200x80?text=Sponsor+1"
+                                    alt="Sponsor 1"></div>
+                            <div class="sponsor"><img src="https://via.placeholder.com/200x80?text=Sponsor+2"
+                                    alt="Sponsor 2"></div>
+                            <div class="sponsor"><img src="https://via.placeholder.com/200x80?text=Sponsor+3"
+                                    alt="Sponsor 3"></div>
+                            <div class="sponsor"><img src="https://via.placeholder.com/200x80?text=Sponsor+4"
+                                    alt="Sponsor 4"></div>
+                            <div class="sponsor"><img src="https://via.placeholder.com/200x80?text=Sponsor+5"
+                                    alt="Sponsor 5"></div>
+                            <!-- duplicates for smooth loop -->
+                            <div class="sponsor"><img src="https://via.placeholder.com/200x80?text=Sponsor+1"
+                                    alt="Sponsor 1"></div>
+                            <div class="sponsor"><img src="https://via.placeholder.com/200x80?text=Sponsor+2"
+                                    alt="Sponsor 2"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Team -->
+                <section id="team">
+                    <h2 class="section-title">Meet the Team</h2>
+                    <p class="muted">A diverse crew of builders, designers, and operators keeping the engine running.
+                    </p>
+                    <div class="cards" style="margin-top:18px">
+                        <article class="card">
+                            <h3>Core</h3>
+                            <p>Strategy, partnerships, and operations.</p>
+                            <a class="btn" href="our-team.html">See Core Team</a>
+                        </article>
+                        <article class="card">
+                            <h3>Tech</h3>
+                            <p>Web, data, and product builds powering our initiatives.</p>
+                            <a class="btn" href="our-team.html">See Tech Team</a>
+                        </article>
+                        <article class="card">
+                            <h3>Creatives</h3>
+                            <p>Brand, design, and storytelling for all things E-Cell.</p>
+                            <a class="btn" href="our-team.html">See Creatives</a>
+                        </article>
+                    </div>
+                </section>
+
+                <!-- Blogs / Gallery / Updates -->
+                <section id="blogs">
+                    <h2 class="section-title">From the Blog</h2>
+                    <div class="cards">
+                        <article class="card">
+                            <div class="chip">Playbook</div>
+                            <h3>Validating your idea at campus</h3>
+                            <p>Practical ways to test demand before you write a single line of code.</p>
+                            <a class="btn" href="blogs.html">Read</a>
+                        </article>
+                        <article class="card">
+                            <div class="chip">Interview</div>
+                            <h3>Alumni founder spotlight</h3>
+                            <p>Lessons learned from failing fast and finding product-market fit.</p>
+                            <a class="btn" href="blogs.html">Read</a>
+                        </article>
+                        <article class="card">
+                            <div class="chip">Guide</div>
+                            <h3>How to pitch in 3 minutes</h3>
+                            <p>Structure your story so judges remember you after the session.</p>
+                            <a class="btn" href="blogs.html">Read</a>
+                        </article>
+                    </div>
+                </section>
+
+                <section id="gallery">
+                    <h2 class="section-title">Gallery</h2>
+                    <div class="gallery" aria-label="Event photos">
+                        <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?q=80&w=800&auto=format&fit=crop"
+                            alt="Workshop" />
+                        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800&auto=format&fit=crop"
+                            alt="Coding" />
+                        <img src="https://images.unsplash.com/photo-1552581234-26160f608093?q=80&w=800&auto=format&fit=crop"
+                            alt="Panel" />
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?q=80&w=800&auto=format&fit=crop"
+                            alt="Team" />
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=800&auto=format&fit=crop"
+                            alt="Meetup" />
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop"
+                            alt="Hackathon" />
+                    </div>
+                </section>
+
+                <section id="updates">
+                    <h2 class="section-title">Updates</h2>
+                    <p class="muted">Recruitments are now open for the Web Dev vertical. Click below to apply.</p>
+                    <div class="hero-buttons">
+                        <a class="btn primary" id="applyBtn" href="#">Apply Now</a>
+                        <a class="btn" href="updates.html">All Announcements</a>
+                    </div>
+                </section>
+            </main>
+
+            <!-- Footer -->
+            <footer>
+                <div class="footer-grid">
+                    <div>
+                        <h4>ECell</h4>
+                        <p>Empowering the next generation of entrepreneurs through innovation, education, and community.
+                        </p>
+                        <div class="socials">
+                            <a href="#">IG</a>
+                            <a href="#">in</a>
+                            <a href="#">Tw</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#events">Events</a></li>
+                            <li><a href="#programs">Programs</a></li>
+                            <li><a href="#resources">Resources</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Contact</h4>
+                        <ul>
+                            <li><a href="mailto:ecell@college.edu">ecell@college.edu</a></li>
+                            <li>+91 12345 67890</li>
+                            <li>College Campus</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="copy">© <span id="year"></span> Entrepreneurship Cell. All rights reserved.</div>
+            </footer>
+
+        </div>
+    </div>
+
+    <!-- libs (unchanged) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.min.js"></script>
+
+    <!-- ORIGINAL script.js (kept exactly as you provided — do NOT change this file) -->
+    <script src="script.js"></script>
+
+    <!-- NON-INVASIVE extra script: reveals nav after loader finishes,
+         improves popup visibility, sponsors auto-scroll, and gallery/footer reveals.
+         This script is externalized here (runs after script.js) so it does not modify your original file. -->
+    <script>
+        (function () {
+            const header = document.querySelector('header');
+            if (header) header.classList.add('hidden-during-loader');
+
+            // helper
+            const $ = s => document.querySelector(s);
+            const $$ = s => Array.from(document.querySelectorAll(s));
+
+            // create popup but keep it hidden off-screen until used
+            const popup = document.createElement('div');
+            popup.className = 'event-popup';
+            popup.setAttribute('role', 'button');
+            popup.innerHTML = 'View details →';
+            document.body.appendChild(popup);
+            popup.style.left = '-9999px';
+            popup.style.top = '-9999px';
+            popup.style.visibility = 'hidden';
+
+            // watch loader visibility / height and reveal nav when loader is collapsed
+            const loader = document.getElementById('loader');
+            function revealNavAfterLoader() {
+                if (!header) return;
+                // show header
+                header.classList.remove('hidden-during-loader');
+
+                // GSAP nav entrance (use correct selector .links a)
+                if (window.gsap) {
+                    gsap.set('.links a', { y: -12, autoAlpha: 0 });
+                    gsap.to('.links a', { y: 0, autoAlpha: 1, stagger: 0.08, duration: 0.6, ease: 'power2.out', delay: 0.06 });
+                }
+            }
+
+            if (!loader) {
+                revealNavAfterLoader();
+            } else {
+                // poll until loader's height becomes near zero OR it's hidden/removed
+                const poll = setInterval(() => {
+                    const rect = loader.getBoundingClientRect();
+                    const style = window.getComputedStyle(loader);
+                    if (rect.height <= 2 || style.display === 'none' || style.visibility === 'hidden' || loader.classList.contains('hidden')) {
+                        clearInterval(poll);
+                        // slight delay to make sure original loader animation finished
+                        setTimeout(revealNavAfterLoader, 40);
+                    }
+                }, 80);
+                // fallback reveal after 7s in case animation timings differ
+                setTimeout(() => { clearInterval(poll); revealNavAfterLoader(); }, 7000);
+            }
+
+            // Sponsors auto-scroll
+            const track = document.getElementById('sponsorsTrack');
+            if (track && window.gsap) {
+                const items = Array.from(track.children);
+                if (items.length < 10) items.forEach(i => track.appendChild(i.cloneNode(true)));
+                // measure total width for half-loop (approx)
+                const totalWidth = Array.from(track.children).reduce((sum, el) => sum + el.getBoundingClientRect().width + 16, 0);
+                gsap.to(track, { x: -totalWidth / 2, ease: 'none', duration: 22, repeat: -1 });
+                track.parentElement.addEventListener('mouseenter', () => gsap.to(track, { timeScale: 0, duration: 0.2 }));
+                track.parentElement.addEventListener('mouseleave', () => gsap.to(track, { timeScale: 1, duration: 0.2 }));
+            }
+
+            // Event hover expansion & cursor-follow popup
+            let activeEvent = null;
+            $$('.event').forEach(card => {
+                // ensure .event-detail exists
+                let detailEl = card.querySelector('.event-detail');
+                if (!detailEl) {
+                    detailEl = document.createElement('div');
+                    detailEl.className = 'event-detail';
+                    detailEl.innerText = card.getAttribute('data-detail') || '';
+                    card.appendChild(detailEl);
+                }
+
+                card.addEventListener('mouseenter', (e) => {
+                    activeEvent = card;
+                    card.classList.add('expanded');
+                    popup.classList.add('visible');
+                    popup.style.visibility = 'visible';
+                    popup.style.left = (e.clientX + 14) + 'px';
+                    popup.style.top = (e.clientY + 14) + 'px';
+                });
+                card.addEventListener('mousemove', (e) => {
+                    popup.style.left = (e.clientX + 14) + 'px';
+                    popup.style.top = (e.clientY + 14) + 'px';
+                });
+                card.addEventListener('mouseleave', () => {
+                    activeEvent = null;
+                    card.classList.remove('expanded');
+                    popup.classList.remove('visible');
+                    popup.style.visibility = 'hidden';
+                });
+                card.addEventListener('click', () => {
+                    const link = card.getAttribute('data-link') || card.querySelector('a')?.getAttribute('href') || '#';
+                    if (link && link !== '#') window.location.href = link;
+                });
+            });
+
+            popup.addEventListener('click', () => { if (activeEvent) activeEvent.click(); });
+            window.addEventListener('keydown', (e) => { if (e.key === 'Tab') popup.classList.remove('visible'); });
+
+            // Gallery & footer reveal
+            if (window.gsap && window.ScrollTrigger) {
+                gsap.registerPlugin(ScrollTrigger);
+                $$('#gallery .gallery img').forEach((img, i) => {
+                    gsap.from(img, { y: 24, autoAlpha: 0, duration: 0.8, delay: i * 0.06, scrollTrigger: { trigger: img, start: 'top 85%' } });
+                });
+                const foot = document.querySelector('footer');
+                if (foot) {
+                    gsap.from(foot, { y: 30, autoAlpha: 0, duration: 0.8, scrollTrigger: { trigger: foot, start: 'top 92%' } });
+                }
+            }
+        })();
+    </script>
+</body>
+
+</html>
